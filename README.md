@@ -1,4 +1,4 @@
-# ComfyUI-PulseOfMotion
+# ComfyUI-Pulse-of-Motion
 
 > **Disclaimer**: All code in this repository is created using vibe coding.
 
@@ -8,7 +8,7 @@ ComfyUI nodes for [Pulse-of-Motion](https://github.com/taco-group/Pulse-of-Motio
 
 ```bash
 cd ComfyUI/custom_nodes
-git clone https://github.com/DiXiaoO/ComfyUI-PulseOfMotion.git
+git clone https://github.com/DiXiaoO/ComfyUI-Pulse-of-Motion.git
 pip install -r ComfyUI-PulseOfMotion/requirements.txt
 ```
 
